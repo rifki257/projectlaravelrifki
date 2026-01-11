@@ -12,5 +12,5 @@
         }
     </style>
 <div class="footer">
-    <span>Copyright rifki awas aja jule</span>
+    <span>@2026 projectlaravelrifki | Rifki Maolana Malik</span>
 </div>
